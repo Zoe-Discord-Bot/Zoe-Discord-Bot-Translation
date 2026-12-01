@@ -2032,5 +2032,8 @@
     "betResultBettorWonAgainst": "🚀😈 %s bet against %s and wins **%s** points!",
     "betResultBettorLostAgainst": "📉😈 %s bet against %s and loses **%s** points.",
     "betResultBettorWonOwnTeam": "🚀🤝 %s bet on their own team and wins **%s** points!",
-    "betResultBettorLostOwnTeam": "📉🤝 %s bet on their own team and loses **%s** points."
+    "betResultBettorLostOwnTeam": "📉🤝 %s bet on their own team and loses **%s** points.",
+    "renderMontagePostTitle": "Weekly montage: %s to %s",
+    "renderMontagePostText": "%d plays of the week in one video.",
+    "renderMontagePostButton": "Watch the montage"
 }
