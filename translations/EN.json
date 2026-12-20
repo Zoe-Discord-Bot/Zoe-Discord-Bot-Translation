@@ -2035,5 +2035,9 @@
     "betResultBettorLostOwnTeam": "📉🤝 %s bet on their own team and loses **%s** points.",
     "renderMontagePostTitle": "Weekly montage: %s to %s",
     "renderMontagePostText": "%d plays of the week in one video.",
-    "renderMontagePostButton": "Watch the montage"
+    "renderMontagePostButton": "Watch the montage",
+    "editionPublishedCardTitleFull": "%s, No. %s",
+    "editionReadersRoleNameFull": "%s readers",
+    "editionReadersJoinedFull": "Done. Zoe will ping you when the next issue of **%s** comes out. Press the button again to stop.",
+    "editionCommentAskDMFull": "*Every week, Zoe writes a journal about what League Of Legends events happened on this server.*\n\nA new issue of **%s** (No. %s) goes out today at %s, and it has a story about you. Read your story and leave a one-line comment with the button below (up to %s characters)."
 }
