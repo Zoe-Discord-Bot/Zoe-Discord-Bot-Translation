@@ -2346,5 +2346,8 @@
     "editionPromiseCommentField": "Your comment",
     "editionPromiseCommentRemoved": "Your comment on the previous promise was removed. You can add a new comment for this one.",
     "editionPromiseCommentTooLate": "Today's paper has already been printed, so this comment was not recorded.",
-    "editionPromiseCommentNoPromise": "You no longer have a promise in today's paper, so this comment was not recorded."
+    "editionPromiseCommentNoPromise": "You no longer have a promise in today's paper, so this comment was not recorded.",
+    "rankCardFullGameButton": "Full game",
+    "rankCardProfileButton": "Profile",
+    "rankCardQuickStatsButton": "Quick stats"
 }
