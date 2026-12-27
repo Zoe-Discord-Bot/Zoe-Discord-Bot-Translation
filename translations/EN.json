@@ -2349,5 +2349,7 @@
     "editionPromiseCommentNoPromise": "You no longer have a promise in today's paper, so this comment was not recorded.",
     "rankCardFullGameButton": "Full game",
     "rankCardProfileButton": "Profile",
-    "rankCardQuickStatsButton": "Quick stats"
+    "rankCardQuickStatsButton": "Quick stats",
+    "editTeamHelpMessageSlashCommand": "Changes the name of a team.",
+    "editTeamDoneMessage": "The team \"%s\" is now called \"%s\"!"
 }
