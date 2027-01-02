@@ -2412,5 +2412,6 @@
     "flashBetOtherAnswer": "You already bet %s on %s. You can only add points on %s.",
     "flashBetAgainstYourself": "You cannot bet against yourself. On this bet, you can only pick **%s**.",
     "flashBetClosed": "Betting is closed on this bet.",
-    "flashBetEnded": "Bet ended"
+    "flashBetEnded": "Bet ended",
+    "dashboardLinkDiscordBoard": "See this leaderboard on Zoe Dashboard"
 }
