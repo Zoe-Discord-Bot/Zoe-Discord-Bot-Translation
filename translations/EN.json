@@ -2413,5 +2413,7 @@
     "flashBetAgainstYourself": "You cannot bet against yourself. On this bet, you can only pick **%s**.",
     "flashBetClosed": "Betting is closed on this bet.",
     "flashBetEnded": "Bet ended",
-    "dashboardLinkDiscordBoard": "See this leaderboard on Zoe Dashboard"
+    "dashboardLinkDiscordBoard": "See this leaderboard on Zoe Dashboard",
+    "matchSummaryCreationRestricted": "You can no longer create templates, because the Zoe team removed three of your templates. If you think this is a mistake, please open a post on [the official server](https://discord.gg/Ec3fG6DpY3).",
+    "feedbackLimitReached": "You have sent a lot of feedback recently. Please try again in 10 minutes."
 }
